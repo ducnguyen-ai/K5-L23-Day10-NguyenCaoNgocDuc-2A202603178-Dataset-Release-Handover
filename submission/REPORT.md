@@ -49,10 +49,10 @@ Kết quả trong `submission/r3007/trace.json` gồm 2 ảnh ở tầng A, 4 �
 
 ## 6. Bug hoặc điểm chưa rõ trong lab (nếu có)
 - Bản tái lập của Người 5 có mã `lab250_68efac8c866e`. Trên máy bàn giao Windows, hai file JSON dùng để tính mã lô có dấu xuống dòng CRLF và cho mã `lab250_95697c6d4612`. Thay CRLF bằng LF trong bộ nhớ cho đúng mã của Người 5. `trace.json` và bằng chứng ảnh bảo mật đã được đối chiếu trên bản bàn giao Windows.
-- Log review do Người 3 chuyển có 18 dòng, gồm 10 xác nhận và 8 bác bỏ. Nhóm cần bổ sung tên thực tế vào ghi chú từng lượt xem để đáp ứng yêu cầu ghi người xem.
+- Log review do Người 3 chuyển có 18 dòng, gồm 10 xác nhận và 8 bác bỏ. Nguyễn Cao Ngọc Đức đã xem lại và đồng ý với kết luận ở 4 ảnh được phân công. Tên Đức đã được ghi vào các dòng tương ứng.
 
 ## 7. Tích hợp và tình trạng cuối
 
 Đã tích hợp tools/trace_query.py, tests/test_trace_query.py và bản sửa tools/view_qc.py từ nhánh Nguyễn Chí Tài. Giải quyết xung đột bằng bộ r3007 trên main đã đạt kiểm tra bàn giao. Truy vết chạy lại trên delivery Windows hiện tại khớp trace.json đã nộp, hash ảnh bảo mật khớp bằng chứng học viên.
 
-Kết quả chuẩn nằm trong r3007/. Phần submission giữ các file theo cấu trúc nộp của đề cho lô luyện tập. Mục cần bổ sung là tên người xem thực tế trong 18 dòng review.
+Kết quả chuẩn nằm trong r3007/. Phần submission giữ các file theo cấu trúc nộp của đề cho lô luyện tập. Còn 14 dòng cần xác nhận người xem theo từng ảnh.

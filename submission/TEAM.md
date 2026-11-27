@@ -18,4 +18,4 @@ Mã nhóm, họ tên và MSHV được cập nhật theo thông tin học viên 
 
 Đã có 18 kết luận trên 17 ảnh, gồm 10 confirmed và 8 rejected, tại r3007/review_log.csv. Mỗi thành viên cần ghi đúng tên người thực sự đã xem và viết kết luận vào note.
 
-Bằng chứng hiện có ghi lời xác nhận cá nhân của Tài. Các mục còn chờ xác nhận được giữ đúng trạng thái. Việc bổ sung tên vào review_log.csv dựa trên người thực sự đã xem và viết kết luận.
+Nguyễn Cao Ngọc Đức xác nhận đã xem và đồng ý với kết luận ở các ảnh 000000001818, 000000006723, 000000007108 và 000000007795. Bốn dòng tương ứng trong review_log.csv đã ghi tên Đức với vai trò người xem lại. Tài đã xác nhận có tham gia review. Cần đối chiếu tên người xem theo từng ảnh cho 14 dòng còn lại.

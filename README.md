@@ -50,7 +50,7 @@ Phạm vi bài nộp hiện tại là luyện tập 3007 theo yêu cầu của n
 | Kiểm thử | 23 test tự tạo đạt, H1–H17 đạt 17 PASS và 0 FAIL |
 | Truy vết | Tầng A 2 ảnh, tầng B 4 ảnh, notify 5 mã người |
 
-Ghi chú review còn cần bổ sung đúng tên người thực sự đã xem từng ảnh.
+Nguyễn Cao Ngọc Đức đã xem lại và đồng ý với 4 kết luận được phân công. Còn 14 dòng cần xác nhận người xem theo từng ảnh.
 
 ## Chạy lại
 
